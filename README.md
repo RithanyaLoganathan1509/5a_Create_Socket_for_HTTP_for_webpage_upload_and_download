@@ -71,6 +71,7 @@ s.close()
 
 ## Download:
 ## Server:
+<img width="165" height="72" alt="Screenshot 2026-12-07 190215" src="https://github.com/user-attachments/assets/e3e831f5-ac68-4204-8b5f-91b87cc5c7ce" />
 
 ## Client:
 <img width="515" height="553" alt="image" src="https://github.com/user-attachments/assets/1b1f8708-e2d1-4e07-bb92-45912558a8c7" />
